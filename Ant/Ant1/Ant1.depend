@@ -1,0 +1,107 @@
+# depslib dependency file v1.0
+1718320679 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\ant.cpp
+	"Ant.h"
+
+1718293779 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\ant.h
+
+1718294180 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\board.h
+	<vector>
+
+1718320769 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\input.cpp
+	"Input.h"
+	<iostream>
+
+1718297322 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\input.h
+	"Board.h"
+	"LangtonAnt.h"
+	"ReverseAnt.h"
+
+1718100868 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\langtonant.h
+	"Ant.h"
+
+1718100894 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\reverseant.h
+	"Ant.h"
+
+1718100873 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\langtonant.cpp
+	"LangtonAnt.h"
+	"Board.h"
+
+1718100900 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\reverseant.cpp
+	"ReverseAnt.h"
+	"Board.h"
+
+1718342854 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\main.cpp
+	"Board.h"
+	"LangtonAnt.h"
+	"ReverseAnt.h"
+	"Input.h"
+	"Output.h"
+	<iostream>
+	<thread>
+
+1718101268 c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\include\output.h
+	"Board.h"
+
+1718342005 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\board.cpp
+	"Board.h"
+	"Ant.h"
+	<iostream>
+
+1718101250 source:c:\users\tultus1\desktop\inne\studia\programowanie_obiektowe\ant1\src\output.cpp
+	"Output.h"
+	"Ant.h"
+	<iostream>
+
+1718342854 source:c:\users\figar\onedrive\pulpit\ant1\main.cpp
+	"Board.h"
+	"LangtonAnt.h"
+	"ReverseAnt.h"
+	"Input.h"
+	"Output.h"
+	<iostream>
+	<thread>
+
+1718294180 c:\users\figar\onedrive\pulpit\ant1\include\board.h
+	<vector>
+
+1718100868 c:\users\figar\onedrive\pulpit\ant1\include\langtonant.h
+	"Ant.h"
+
+1718293779 c:\users\figar\onedrive\pulpit\ant1\include\ant.h
+
+1718100894 c:\users\figar\onedrive\pulpit\ant1\include\reverseant.h
+	"Ant.h"
+
+1718297322 c:\users\figar\onedrive\pulpit\ant1\include\input.h
+	"Board.h"
+	"LangtonAnt.h"
+	"ReverseAnt.h"
+
+1718101268 c:\users\figar\onedrive\pulpit\ant1\include\output.h
+	"Board.h"
+
+1718320679 source:c:\users\figar\onedrive\pulpit\ant1\src\ant.cpp
+	"Ant.h"
+
+1718342005 source:c:\users\figar\onedrive\pulpit\ant1\src\board.cpp
+	"Board.h"
+	"Ant.h"
+	<iostream>
+
+1718320769 source:c:\users\figar\onedrive\pulpit\ant1\src\input.cpp
+	"Input.h"
+	<iostream>
+
+1718101250 source:c:\users\figar\onedrive\pulpit\ant1\src\output.cpp
+	"Output.h"
+	"Ant.h"
+	<iostream>
+
+1718100900 source:c:\users\figar\onedrive\pulpit\ant1\src\reverseant.cpp
+	"ReverseAnt.h"
+	"Board.h"
+
+1718343488 source:c:\users\figar\onedrive\pulpit\ant1\src\langtonant.cpp
+	"LangtonAnt.h"
+	"Board.h"
+
